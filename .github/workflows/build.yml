@@ -32,7 +32,7 @@ jobs:
           path: PkgForge.apk
 
   ios:
-    runs-on: macos-26
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Unpack PkgForge.zip (if the sources were uploaded as one archive)
